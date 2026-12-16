@@ -5,13 +5,15 @@ Formação UI/UX Designer da DIO · Desafio Criando um Wireframe de Média Fidel
 
 Uma pessoa recebe um link pelo celular. Ela quer jogar com obstáculos. Ao abrir a página, consegue descobrir o que vale um ponto, escolher o labirinto e começar sem consultar o manual?
 
+**[Jogar o protótipo no navegador](https://caiomoreirapsicanalista-debug.github.io/cobrinha-coral-wireframe/)** · [Ver o roteiro de teste](roteiro-de-teste.md)
+
 ![A mesma tela de 390 × 844 px com Campo aberto e Labirinto selecionados. A marca de seleção, o desenho do tabuleiro e o botão mudam juntos.](images/comparacao.png)
 
 [Ver o desenho editável no Figma](https://www.figma.com/design/h9bT5UMEih94Eepu62AnlN?node-id=1-2) · [Ampliar Campo aberto](images/campo-aberto.png) · [Ampliar Labirinto](images/labirinto.png)
 
 ## Como experimentar
 
-Baixe o projeto, extraia a pasta e abra **index.html** no navegador. A página funciona localmente, inclusive sem internet. O arquivo do Figma permite alternar as duas opções de uma mesma página. A versão em HTML permite jogar.
+Abra o protótipo pelo link acima. Para testar sem internet, baixe o projeto, extraia a pasta e abra **index.html** no navegador. O arquivo do Figma permite alternar as duas opções de uma mesma página. A versão em HTML permite jogar.
 
 1. Compare **Campo aberto** e **Labirinto**. Observe as paredes, a marca de seleção e o texto do botão.
 2. Comece a partida. Deslize no tabuleiro ou use as setas. Cada leão vale um ponto e faz a cobra crescer.
